@@ -5,7 +5,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: b19-llvm\n"
-"Report-Msgid-Bugs-To: i18n@b19.dev\n"
+"Report-Msgid-Bugs-To: https://github.com/damian-buho/b19-llvm/issues\n"
 "POT-Creation-Date: 2026-05-02 16:15-0300\n"
 "PO-Revision-Date: 2026-03-22 00:00+0000\n"
 "Last-Translator: b19 team\n"
