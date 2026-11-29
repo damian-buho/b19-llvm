@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: b19-llvm\n"
 "Report-Msgid-Bugs-To: https://github.com/damian-buho/b19-llvm/issues\n"
-"POT-Creation-Date: 2026-05-02 16:15-0300\n"
+"POT-Creation-Date: 2026-11-29 23:51+0000\n"
 "PO-Revision-Date: 2026-03-22 00:00+0000\n"
 "Last-Translator: b19 team\n"
 "Language-Team: Spanish\n"
@@ -16,101 +16,147 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: .container/base/tools.d/setup-build:72
-msgid "sccache without %s causes build races, falling back to ccache"
+#: .container/base/tools.d/setup-build:94
+#, fuzzy
+msgid "sccache without a remote backend causes daemon races, switching to %s"
 msgstr "sccache sin %s provoca conflictos de compilación, usando ccache"
 
-#: .container/base/tools.d/setup-build:81
+#: .container/base/tools.d/setup-build:102
 msgid "Create sccache cache directory"
 msgstr "Crear directorio de caché sccache"
 
-#: .container/base/tools.d/setup-build:84
-msgid "Compile cache: sccache + Redis (%s)"
+#: .container/base/tools.d/setup-build:106
+#, fuzzy
+msgid "Compile cache: sccache + remote (%s)"
 msgstr "Caché de compilación: sccache + Redis (%s)"
 
-#: .container/base/tools.d/setup-build:89
+#: .container/base/tools.d/setup-build:108
+#, fuzzy
+msgid "Compile cache: sccache (%s)"
+msgstr "Caché de compilación: ccache (%s)"
+
+#: .container/base/tools.d/setup-build:113
 msgid "Create ccache cache directory"
 msgstr "Crear directorio de caché ccache"
 
-#: .container/base/tools.d/setup-build:95
-msgid "Compile cache: ccache + Redis (%s)"
+#: .container/base/tools.d/setup-build:117
+#, fuzzy
+msgid "Compile cache: ccache + remote (%s)"
 msgstr "Caché de compilación: ccache + Redis (%s)"
 
-#: .container/base/tools.d/setup-build:97
+#: .container/base/tools.d/setup-build:119
 msgid "Compile cache: ccache (%s)"
 msgstr "Caché de compilación: ccache (%s)"
 
-#: .container/base/tools.d/setup-build:104
+#: .container/base/tools.d/setup-build:126
 msgid "Compile cache: %s"
 msgstr "Caché de compilación: %s"
 
-#: .container/base/build.d/compile-llvm/post/900-show-cache-stats.i.sh:4
-#: .container/base/build.d/compile-llvm/post/900-show-cache-stats.i.sh:5
-msgid "stats: %s"
-msgstr "estadísticas: %s"
-
-#: .container/base/build.d/compile-llvm/post/900-show-cache-stats.i.sh:6
-msgid "Compile cache was disabled (%s), no stats"
-msgstr "Caché de compilación desactivada (%s), sin estadísticas"
-
-#: .container/base/build.d/compile-llvm/post/900-show-cache-stats.i.sh:7
-msgid "Unknown compile cache mode: %s"
-msgstr "Modo de caché de compilación desconocido: %s"
-
-#: .container/base/build.d/base/post/050-install-compile-cache.sh:9
+#: .container/base/build.d/base/post/050-install-compile-cache.sh:13
+#: .container/base/build.d/base/post/300-install-mold.sh:14
 msgid "Extract %s"
 msgstr "Extraer %s"
 
-#: .container/base/build.d/base/post/050-install-compile-cache.sh:15
+#: .container/base/build.d/base/post/050-install-compile-cache.sh:19
 msgid "Install sccache"
 msgstr "Instalar sccache"
 
-#: .container/base/build.d/base/post/100-install-llvm.sh:8
+#: .container/base/build.d/base/post/100-install-llvm.sh:12
 msgid "Setting clang alternatives for version %s"
 msgstr "Estableciendo alternativas de clang para la versión %s"
 
-#: .container/base/build.d/base/post/100-install-llvm.sh:12
+#: .container/base/build.d/base/post/100-install-llvm.sh:16
 msgid "Setting lld alternative for version %s"
 msgstr "Estableciendo alternativa de lld para la versión %s"
 
-#: .container/base/build.d/base/post/100-install-llvm.sh:15
+#: .container/base/build.d/base/post/100-install-llvm.sh:19
 msgid "Setting lldb alternative for version %s"
 msgstr "Estableciendo alternativa de lldb para la versión %s"
 
-#: .container/base/build.d/base/post/100-install-llvm.sh:18
+#: .container/base/build.d/base/post/100-install-llvm.sh:22
 msgid "Setting clang-format alternative for version %s"
 msgstr "Estableciendo alternativa de clang-format para la versión %s"
 
-#: .container/base/build.d/base/post/100-install-llvm.sh:21
+#: .container/base/build.d/base/post/100-install-llvm.sh:25
 msgid "Setting clang-tidy alternative for version %s"
 msgstr "Estableciendo alternativa de clang-tidy para la versión %s"
 
-#: .container/base/build.d/base/post/100-install-llvm.sh:24
+#: .container/base/build.d/base/post/100-install-llvm.sh:28
 #, fuzzy
 msgid "Setting llvm-config alternative for version %s"
 msgstr "Estableciendo alternativa de lld para la versión %s"
 
-#: .container/base/build.d/base/post/100-install-llvm.sh:27
+#: .container/base/build.d/base/post/100-install-llvm.sh:31
 msgid "LLVM/Clang %s alternatives set"
 msgstr "Alternativas de LLVM/Clang %s establecidas"
 
-#: .container/base/build.d/base/pre/200-setup-sources.sh:18
+#: .container/base/build.d/base/post/300-install-mold.sh:24
+msgid "B19_BUILD_DISABLE_MOLD=%s, keeping the system linker"
+msgstr "B19_BUILD_DISABLE_MOLD=%s, se mantiene el enlazador del sistema"
+
+#: .container/base/build.d/base/post/300-install-mold.sh:28
+#: .container/base/build.d/base/post/300-install-mold.sh:31
+msgid "Link mold as %s"
+msgstr "Enlazar mold como %s"
+
+#: .container/base/build.d/base/post/300-install-mold.sh:35
+msgid "LD says: %s"
+msgstr "LD dice: %s"
+
+#: .container/base/build.d/base/pre/200-setup-sources.sh:22
 msgid "Downloaded file does not look like an ASCII-armored PGP key: %s"
 msgstr "El archivo descargado no parece una clave PGP ASCII-armored: %s"
 
-#: .container/base/build.d/base/pre/200-setup-sources.sh:23
+#: .container/base/build.d/base/pre/200-setup-sources.sh:27
 msgid "Downloaded LLVM GPG key"
 msgstr "Clave GPG de LLVM descargada"
 
-#: .container/base/build.d/base/pre/200-setup-sources.sh:27
-#: .container/base/build.d/base/pre/200-setup-sources.sh:32
+#: .container/base/build.d/base/pre/200-setup-sources.sh:31
+#: .container/base/build.d/base/pre/200-setup-sources.sh:36
 msgid "Render %s"
 msgstr "Generando %s"
 
-#: .container/base/build.d/base/pre/200-setup-sources.sh:35
+#: .container/base/build.d/base/pre/200-setup-sources.sh:39
 msgid "Remove %s"
 msgstr "Eliminando %s"
 
-#: .container/base/build.d/base/pre/200-setup-sources.sh:38
+#: .container/base/build.d/base/pre/200-setup-sources.sh:42
 msgid "LLVM repository configured for %s and %s"
 msgstr "Repositorio LLVM configurado para %s y %s"
+
+#: .container/base/build.d/compile-llvm/post/900-show-cache-stats.i.sh:8
+#: .container/base/build.d/compile-llvm/post/900-show-cache-stats.i.sh:9
+msgid "stats: %s"
+msgstr "estadísticas: %s"
+
+#: .container/base/build.d/compile-llvm/post/900-show-cache-stats.i.sh:10
+msgid "Compile cache was disabled (%s), no stats"
+msgstr "Caché de compilación desactivada (%s), sin estadísticas"
+
+#: .container/base/build.d/compile-llvm/post/900-show-cache-stats.i.sh:11
+msgid "Unknown compile cache mode: %s"
+msgstr "Modo de caché de compilación desconocido: %s"
+
+#: .container/user/test.d/1100-compile-cache-assembly.sh:16
+msgid "sccache wrapper missing assembly bypass (clang-%s)"
+msgstr ""
+
+#: .container/user/test.d/1100-compile-cache-assembly.sh:22
+msgid "ccache wrapper missing assembly bypass (clang-%s)"
+msgstr ""
+
+#: .container/user/test.d/1100-compile-cache-assembly.sh:26
+msgid "compile-cache assembly bypass verified (clang-%s)"
+msgstr ""
+
+#: .container/user/test.d/1300-compile-test.sh:21
+msgid "clang-%s compile test passed"
+msgstr ""
+
+#: .container/user/test.d/1300-compile-test.sh:29
+msgid "clang++-%s compile test passed"
+msgstr ""
+
+#: .container/user/test.d/1300-compile-test.sh:43
+msgid "cmake %s + ninja %s build test passed"
+msgstr ""

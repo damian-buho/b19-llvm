@@ -4,9 +4,9 @@
 # SPDX-License-Identifier: MIT
 msgid ""
 msgstr ""
-"Project-Id-Version: llvm 1.1.9\n"
+"Project-Id-Version: llvm 0.7.25-8-gff52682\n"
 "Report-Msgid-Bugs-To: https://github.com/damian-buho/b19-llvm/issues\n"
-"POT-Creation-Date: 2026-09-07 03:45+0000\n"
+"POT-Creation-Date: 2026-11-29 23:51+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -15,39 +15,40 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: .container/base/tools.d/setup-build:93
+#: .container/base/tools.d/setup-build:94
 msgid "sccache without a remote backend causes daemon races, switching to %s"
 msgstr ""
 
-#: .container/base/tools.d/setup-build:101
+#: .container/base/tools.d/setup-build:102
 msgid "Create sccache cache directory"
 msgstr ""
 
-#: .container/base/tools.d/setup-build:105
+#: .container/base/tools.d/setup-build:106
 msgid "Compile cache: sccache + remote (%s)"
 msgstr ""
 
-#: .container/base/tools.d/setup-build:107
+#: .container/base/tools.d/setup-build:108
 msgid "Compile cache: sccache (%s)"
 msgstr ""
 
-#: .container/base/tools.d/setup-build:112
+#: .container/base/tools.d/setup-build:113
 msgid "Create ccache cache directory"
 msgstr ""
 
-#: .container/base/tools.d/setup-build:116
+#: .container/base/tools.d/setup-build:117
 msgid "Compile cache: ccache + remote (%s)"
 msgstr ""
 
-#: .container/base/tools.d/setup-build:118
+#: .container/base/tools.d/setup-build:119
 msgid "Compile cache: ccache (%s)"
 msgstr ""
 
-#: .container/base/tools.d/setup-build:125
+#: .container/base/tools.d/setup-build:126
 msgid "Compile cache: %s"
 msgstr ""
 
 #: .container/base/build.d/base/post/050-install-compile-cache.sh:13
+#: .container/base/build.d/base/post/300-install-mold.sh:14
 msgid "Extract %s"
 msgstr ""
 
@@ -81,6 +82,19 @@ msgstr ""
 
 #: .container/base/build.d/base/post/100-install-llvm.sh:31
 msgid "LLVM/Clang %s alternatives set"
+msgstr ""
+
+#: .container/base/build.d/base/post/300-install-mold.sh:24
+msgid "B19_BUILD_DISABLE_MOLD=%s, keeping the system linker"
+msgstr ""
+
+#: .container/base/build.d/base/post/300-install-mold.sh:28
+#: .container/base/build.d/base/post/300-install-mold.sh:31
+msgid "Link mold as %s"
+msgstr ""
+
+#: .container/base/build.d/base/post/300-install-mold.sh:35
+msgid "LD says: %s"
 msgstr ""
 
 #: .container/base/build.d/base/pre/200-setup-sources.sh:22

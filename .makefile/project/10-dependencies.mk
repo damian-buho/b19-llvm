@@ -13,6 +13,33 @@ $(FETCH_PATH)/.llvm-key.1.stamp: .container/base/deps/llvm-key/url.deps .contain
 
 PREREQUISITES += .container/base/deps/llvm-key/hash.deps
 
+$(FETCH_PATH)/.mold.3.0.0.amd64.stamp: .container/base/deps/mold/amd64.url.deps .container/base/deps/mold/version.deps
+	M6E_DEPS_STAGE=base TARGETARCH=amd64 .makefile/container/scripts/fetch.sh mold
+	touch $@
+
+.container/base/deps/mold/amd64.hash.deps: $(FETCH_PATH)/.mold.3.0.0.amd64.stamp
+	M6E_DEPS_STAGE=base TARGETARCH=amd64 .makefile/container/scripts/update-hash.sh mold
+
+PREREQUISITES += .container/base/deps/mold/amd64.hash.deps
+
+$(FETCH_PATH)/.mold.3.0.0.arm64.stamp: .container/base/deps/mold/arm64.url.deps .container/base/deps/mold/version.deps
+	M6E_DEPS_STAGE=base TARGETARCH=arm64 .makefile/container/scripts/fetch.sh mold
+	touch $@
+
+.container/base/deps/mold/arm64.hash.deps: $(FETCH_PATH)/.mold.3.0.0.arm64.stamp
+	M6E_DEPS_STAGE=base TARGETARCH=arm64 .makefile/container/scripts/update-hash.sh mold
+
+PREREQUISITES += .container/base/deps/mold/arm64.hash.deps
+
+$(FETCH_PATH)/.mold.3.0.0.riscv64.stamp: .container/base/deps/mold/riscv64.url.deps .container/base/deps/mold/version.deps
+	M6E_DEPS_STAGE=base TARGETARCH=riscv64 .makefile/container/scripts/fetch.sh mold
+	touch $@
+
+.container/base/deps/mold/riscv64.hash.deps: $(FETCH_PATH)/.mold.3.0.0.riscv64.stamp
+	M6E_DEPS_STAGE=base TARGETARCH=riscv64 .makefile/container/scripts/update-hash.sh mold
+
+PREREQUISITES += .container/base/deps/mold/riscv64.hash.deps
+
 $(FETCH_PATH)/.sccache.0.14.0.amd64.stamp: .container/base/deps/sccache/amd64.url.deps .container/base/deps/sccache/version.deps
 	M6E_DEPS_STAGE=base TARGETARCH=amd64 .makefile/container/scripts/fetch.sh sccache
 	touch $@

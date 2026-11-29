@@ -22,6 +22,7 @@ LLVM/Clang toolchain base image used as builder for zig and other LLVM-based pro
 - `clang`, `lld`, `lldb`, `clang-format`, `clang-tidy`, `clang-tools`, `libc++-dev`, `libc++abi-dev`
 - Versioned alternatives registered
 - `sccache` intercepts `clang`/`clang++`
+- `mold` linked as `/usr/bin/ld` from a pinned release (`deps/mold/`, `base/post/300-install-mold.sh`); any non-empty `B19_BUILD_DISABLE_MOLD` keeps the system linker
 - Probe-selected CFLAGS/LDFLAGS (same mechanism as gcc)
 - `get-llvm-version` anchors its regular expression to `clang version` via lookbehind: apt.llvm.org snapshot builds embed a dotted build timestamp in the version banner’s parenthetical, which an unanchored `\d+(?:\.\d+)+` also matches on the same line, leaking a second line into the command’s output
 
