@@ -13,7 +13,7 @@ projectfile:
     # primary ref of org.projectfile.sinks
     repository: docker.io/damianbuho/b19-llvm
     # identity.version
-    tag: 0.8.0-llvm22
+    tag: 0.9.0-llvm22
     digest: ""
   # implicit unit
   shape: singleton

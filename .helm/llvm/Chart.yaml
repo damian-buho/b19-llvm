@@ -10,8 +10,8 @@ apiVersion: v2
 name: llvm
 description: Community-maintained distribution of LLVM/Clang based on B19/Ubuntu
 type: application
-version: 0.8.0
-appVersion: 0.8.0
+version: 0.9.0
+appVersion: 0.9.0
 kubeVersion: '>=1.30.0-0'
 sources:
   - https://github.com/damian-buho/b19-llvm
@@ -31,5 +31,5 @@ dependencies:
 annotations:
   artifacthub.io/images: |
     - name: llvm
-      image: docker.io/damianbuho/b19-llvm:0.8.0-llvm22
+      image: docker.io/damianbuho/b19-llvm:0.9.0-llvm22
   artifacthub.io/license: MIT
